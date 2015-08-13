@@ -1,4 +1,4 @@
-Preferences is an simple way to work with SharedPreferences and Objects.
+Preferences is a simple way to work with SharedPreferences and Objects.
 
 
 1. Initialize Preferences
